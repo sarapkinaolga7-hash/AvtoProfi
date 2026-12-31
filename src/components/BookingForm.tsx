@@ -81,18 +81,6 @@ export default function BookingForm() {
       preferredDate,
       comment: comment.trim(),
     };
-    const { error } = await supabase.from('booking_requests').insert({
-      name: payload.name,
-      phone: payload.phone,
-      service: payload.service,
-      car_brand: payload.carBrand,
-      preferred_date: payload.preferredDate || null,
-      comment: payload.comment || null,
-    });
-    if (error) {
-      setStatus('error');
-      return;
-    }
     try {
       await sendToTelegram(payload);
     } catch {
