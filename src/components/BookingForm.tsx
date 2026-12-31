@@ -18,7 +18,8 @@ const CAR_BRANDS = [
 type Status = 'idle' | 'sending' | 'success' | 'error';
 
 const TELEGRAM_API_BASE = 'https://api.telegram.org';
-const TELEGRAM_BOT_TOKEN = import.meta.env.VITE_TELEGRAM_BOT_TOKEN as string;
+const TELEGRAM_BOT_TOKEN = '9119694072:AAGE43R66Dd3EnjW4A9vcmHMAxx-TAIYk_k';
+
 const TELEGRAM_CHAT_ID = '9083745875';
 
 const inputClass =
